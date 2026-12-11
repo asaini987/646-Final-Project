@@ -1,0 +1,16 @@
+{
+  "system": "B3 B2 + listwise rerank",
+  "llm": "Qwen/Qwen3-4B",
+  "quant": "bnb nf4, fp16 compute",
+  "thinking": false,
+  "decoding": "greedy",
+  "top": 20,
+  "doc_chars": 600,
+  "n_queries": 100,
+  "qid_fingerprint": "2c77c43720eb",
+  "complete_permutations": 61,
+  "llm_calls": 100,
+  "mean_seconds_per_call": 13.95,
+  "seconds_this_session": 1395.8,
+  "written": "2026-12-10 13:25:47"
+}

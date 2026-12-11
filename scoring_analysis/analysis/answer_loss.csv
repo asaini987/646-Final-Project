@@ -1,0 +1,10 @@
+measure,value,of,share_%
+non-fallback queries,135,500,27.0
+lose >=1 answer,31,135,23.0
+lose all answers,27,135,20.0
+"answer recall within C(q), %",78.2,135,
+C(q) = U (no filtering),0,135,0.0
+eligible for attribution,104,500,20.8
+|C(q)| median,4,135,
+|C(q)| 90th percentile,46,135,
+fallback queries that still had C(q) (answer loss among them),0,0,

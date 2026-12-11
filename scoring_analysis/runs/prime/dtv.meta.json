@@ -1,0 +1,17 @@
+{
+  "system": "dtv",
+  "model": "Qwen/Qwen3-Embedding-0.6B",
+  "query_prompt": "Instruct: Given a biomedical question, retrieve the knowledge-base entity that answers it\nQuery: ",
+  "pipeline_out": "prime_candidates_entity_context_500.jsonl",
+  "dense_run_for_fallback": "runs/prime/b2_dense_norel.jsonl",
+  "n_queries": 500,
+  "qid_fingerprint": "525e29a973c3",
+  "fallback_counts": {
+    "empty_candidates": 357,
+    "none": 135,
+    "invalid_json": 2,
+    "unresolved_anchor": 6
+  },
+  "seconds": 38.8,
+  "written": "2026-12-10 12:51:51"
+}

@@ -1,0 +1,9 @@
+system,path_length,non_answers_in_top5,violating_C_%
+B1,all,486,96.9
+B1,1-hop,466,96.8
+B1,2-hop,20,100.0
+B2,all,498,96.8
+B2,1-hop,478,96.7
+B2,2-hop,20,100.0
+B3,all,91,95.6
+B3,1-hop,91,95.6

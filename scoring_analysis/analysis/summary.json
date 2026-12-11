@@ -1,0 +1,280 @@
+{
+ "n_queries": 500,
+ "n_candidates_U": 129375,
+ "checks": [
+  {
+   "check": "B3 Recall@20 equals B2 on every reranked query",
+   "pass": true
+  },
+  {
+   "check": "B1 Hit@1 near reported 16.7 (ours 15.8)",
+   "pass": true
+  }
+ ],
+ "fallbacks": [
+  {
+   "reason": "empty_candidates",
+   "queries": 357,
+   "share_%": 71.4
+  },
+  {
+   "reason": "none (pipeline used)",
+   "queries": 135,
+   "share_%": 27.0
+  },
+  {
+   "reason": "unresolved_anchor",
+   "queries": 6,
+   "share_%": 1.2
+  },
+  {
+   "reason": "invalid_json",
+   "queries": 2,
+   "share_%": 0.4
+  }
+ ],
+ "answer_loss": [
+  {
+   "measure": "non-fallback queries",
+   "value": 135,
+   "of": 500,
+   "share_%": 27.0
+  },
+  {
+   "measure": "lose >=1 answer",
+   "value": 31,
+   "of": 135,
+   "share_%": 23.0
+  },
+  {
+   "measure": "lose all answers",
+   "value": 27,
+   "of": 135,
+   "share_%": 20.0
+  },
+  {
+   "measure": "answer recall within C(q), %",
+   "value": 78.2,
+   "of": 135,
+   "share_%": ""
+  },
+  {
+   "measure": "C(q) = U (no filtering)",
+   "value": 0,
+   "of": 135,
+   "share_%": 0.0
+  },
+  {
+   "measure": "eligible for attribution",
+   "value": 104,
+   "of": 500,
+   "share_%": 20.8
+  },
+  {
+   "measure": "|C(q)| median",
+   "value": 4,
+   "of": 135,
+   "share_%": ""
+  },
+  {
+   "measure": "|C(q)| 90th percentile",
+   "value": 46,
+   "of": 135,
+   "share_%": ""
+  },
+  {
+   "measure": "fallback queries that still had C(q) (answer loss among them)",
+   "value": 0,
+   "of": 0,
+   "share_%": null
+  }
+ ],
+ "attribution": [
+  {
+   "system": "B1",
+   "path_length": "all",
+   "eligible_queries": 104,
+   "top1_errors": 92,
+   "relational": 89,
+   "textual": 3,
+   "relational_%": 96.7,
+   "textual_%": 3.3
+  },
+  {
+   "system": "B1",
+   "path_length": "1-hop",
+   "eligible_queries": 100,
+   "top1_errors": 88,
+   "relational": 85,
+   "textual": 3,
+   "relational_%": 96.6,
+   "textual_%": 3.4
+  },
+  {
+   "system": "B1",
+   "path_length": "2-hop",
+   "eligible_queries": 4,
+   "top1_errors": 4,
+   "relational": 4,
+   "textual": 0,
+   "relational_%": 100.0,
+   "textual_%": 0.0
+  },
+  {
+   "system": "B2",
+   "path_length": "all",
+   "eligible_queries": 104,
+   "top1_errors": 94,
+   "relational": 92,
+   "textual": 2,
+   "relational_%": 97.9,
+   "textual_%": 2.1
+  },
+  {
+   "system": "B2",
+   "path_length": "1-hop",
+   "eligible_queries": 100,
+   "top1_errors": 90,
+   "relational": 88,
+   "textual": 2,
+   "relational_%": 97.8,
+   "textual_%": 2.2
+  },
+  {
+   "system": "B2",
+   "path_length": "2-hop",
+   "eligible_queries": 4,
+   "top1_errors": 4,
+   "relational": 4,
+   "textual": 0,
+   "relational_%": 100.0,
+   "textual_%": 0.0
+  },
+  {
+   "system": "B3",
+   "path_length": "all",
+   "eligible_queries": 19,
+   "top1_errors": 15,
+   "relational": 14,
+   "textual": 1,
+   "relational_%": 93.3,
+   "textual_%": 6.7
+  },
+  {
+   "system": "B3",
+   "path_length": "1-hop",
+   "eligible_queries": 19,
+   "top1_errors": 15,
+   "relational": 14,
+   "textual": 1,
+   "relational_%": 93.3,
+   "textual_%": 6.7
+  }
+ ],
+ "attribution_top5": [
+  {
+   "system": "B1",
+   "path_length": "all",
+   "non_answers_in_top5": 486,
+   "violating_C_%": 96.9
+  },
+  {
+   "system": "B1",
+   "path_length": "1-hop",
+   "non_answers_in_top5": 466,
+   "violating_C_%": 96.8
+  },
+  {
+   "system": "B1",
+   "path_length": "2-hop",
+   "non_answers_in_top5": 20,
+   "violating_C_%": 100.0
+  },
+  {
+   "system": "B2",
+   "path_length": "all",
+   "non_answers_in_top5": 498,
+   "violating_C_%": 96.8
+  },
+  {
+   "system": "B2",
+   "path_length": "1-hop",
+   "non_answers_in_top5": 478,
+   "violating_C_%": 96.7
+  },
+  {
+   "system": "B2",
+   "path_length": "2-hop",
+   "non_answers_in_top5": 20,
+   "violating_C_%": 100.0
+  },
+  {
+   "system": "B3",
+   "path_length": "all",
+   "non_answers_in_top5": 91,
+   "violating_C_%": 95.6
+  },
+  {
+   "system": "B3",
+   "path_length": "1-hop",
+   "non_answers_in_top5": 91,
+   "violating_C_%": 95.6
+  }
+ ],
+ "ranking_oracle": [
+  {
+   "queries": "all queries",
+   "n": 500,
+   "system": "DtV",
+   "hit@1": 21.6,
+   "hit@5": 40.4,
+   "recall@20": 43.2,
+   "mrr": 30.5
+  },
+  {
+   "queries": "all queries",
+   "n": 500,
+   "system": "DtV + ranking oracle",
+   "hit@1": 27.6,
+   "hit@5": 42.4,
+   "recall@20": 44.1,
+   "mrr": 34.6
+  },
+  {
+   "queries": "all queries",
+   "n": 500,
+   "system": "ranking loss (oracle - DtV)",
+   "hit@1": 6.0,
+   "hit@5": 2.0,
+   "recall@20": 1.0,
+   "mrr": 4.1
+  },
+  {
+   "queries": "non-fallback only",
+   "n": 135,
+   "system": "DtV",
+   "hit@1": 57.8,
+   "hit@5": 72.6,
+   "recall@20": 74.7,
+   "mrr": 64.7
+  },
+  {
+   "queries": "non-fallback only",
+   "n": 135,
+   "system": "DtV + ranking oracle",
+   "hit@1": 80.0,
+   "hit@5": 80.0,
+   "recall@20": 78.2,
+   "mrr": 80.0
+  },
+  {
+   "queries": "non-fallback only",
+   "n": 135,
+   "system": "ranking loss (oracle - DtV)",
+   "hit@1": 22.2,
+   "hit@5": 7.4,
+   "recall@20": 3.5,
+   "mrr": 15.3
+  }
+ ]
+}

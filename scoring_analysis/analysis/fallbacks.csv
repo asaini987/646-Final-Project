@@ -1,0 +1,5 @@
+reason,queries,share_%
+empty_candidates,357,71.4
+none (pipeline used),135,27.0
+unresolved_anchor,6,1.2
+invalid_json,2,0.4
