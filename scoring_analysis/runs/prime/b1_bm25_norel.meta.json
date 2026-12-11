@@ -1,0 +1,13 @@
+{
+  "system": "B1 BM25 (bm25s)",
+  "k1": 1.5,
+  "b": 0.75,
+  "stopwords": "en",
+  "add_rel": false,
+  "n_queries": 500,
+  "qid_fingerprint": "525e29a973c3",
+  "n_candidates": 129375,
+  "index_seconds": 0.0,
+  "search_seconds": 0.7,
+  "written": "2026-12-10 12:06:13"
+}

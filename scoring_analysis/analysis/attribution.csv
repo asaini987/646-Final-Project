@@ -1,0 +1,9 @@
+system,path_length,eligible_queries,top1_errors,relational,textual,relational_%,textual_%
+B1,all,104,92,89,3,96.7,3.3
+B1,1-hop,100,88,85,3,96.6,3.4
+B1,2-hop,4,4,4,0,100.0,0.0
+B2,all,104,94,92,2,97.9,2.1
+B2,1-hop,100,90,88,2,97.8,2.2
+B2,2-hop,4,4,4,0,100.0,0.0
+B3,all,19,15,14,1,93.3,6.7
+B3,1-hop,19,15,14,1,93.3,6.7

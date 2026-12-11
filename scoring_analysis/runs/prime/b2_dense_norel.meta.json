@@ -1,0 +1,15 @@
+{
+  "system": "B2 dense",
+  "model": "Qwen/Qwen3-Embedding-0.6B",
+  "dtype": "fp16",
+  "max_len": 512,
+  "max_chars": 4000,
+  "add_rel": false,
+  "query_prompt": "Instruct: Given a biomedical question, retrieve the knowledge-base entity that answers it\nQuery: ",
+  "n_queries": 500,
+  "qid_fingerprint": "525e29a973c3",
+  "n_candidates": 129375,
+  "embed_seconds_this_session": 22.6,
+  "search_seconds": 123.6,
+  "written": "2026-12-10 12:09:34"
+}

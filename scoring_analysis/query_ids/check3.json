@@ -1,0 +1,14 @@
+{
+ "dataset": "prime",
+ "split": "test",
+ "seed": 0,
+ "source": "query_manifest.json",
+ "purpose": "end-to-end check before the full run",
+ "n": 3,
+ "fingerprint": "c999b2258b67",
+ "qids": [
+  3457,
+  2213,
+  6175
+ ]
+}

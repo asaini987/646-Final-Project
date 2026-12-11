@@ -1,0 +1,15 @@
+{
+ "dataset": "prime",
+ "seed": 646,
+ "sampler": "random.Random(seed).sample, sorted",
+ "test_split_size": 2801,
+ "val_split_size": 2241,
+ "split": "val",
+ "n": 3,
+ "fingerprint": "6422240a6741",
+ "qids": [
+  308,
+  974,
+  9665
+ ]
+}
